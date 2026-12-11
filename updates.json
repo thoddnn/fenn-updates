@@ -1,5 +1,11 @@
 [   
     {
+    "version": "1.4.0",
+    "url": "https://pub-f40329f6b3a3433ba182d92b35d4e0a6.r2.dev/Fenn-1.4.0-arm64.dmg",
+    "releaseNotes": "Better Chat and macOS compatibility fix",
+    "releaseDate": "2026-12-11"
+    },
+    {
     "version": "1.3.9",
     "url": "https://pub-f40329f6b3a3433ba182d92b35d4e0a6.r2.dev/Fenn-1.3.9-arm64.dmg",
     "releaseNotes": "Search your Mac files from your iPhone, faster answers with new models and more responsive chat",
