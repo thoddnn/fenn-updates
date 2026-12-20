@@ -1,5 +1,11 @@
 [   
     {
+    "version": "1.4.1",
+    "url": "https://pub-f40329f6b3a3433ba182d92b35d4e0a6.r2.dev/Fenn-1.4.1-arm64.dmg",
+    "releaseNotes": "File History, faster audio transcription and more reliable Chat",
+    "releaseDate": "2026-12-11"
+    },
+    {
     "version": "1.4.0",
     "url": "https://pub-f40329f6b3a3433ba182d92b35d4e0a6.r2.dev/Fenn-1.4.0-arm64.dmg",
     "releaseNotes": "Better Chat and macOS compatibility fix",
